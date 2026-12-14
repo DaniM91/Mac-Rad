@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 6 * * 1-5'
   workflow_dispatch:
+    inputs:
+      solo_telegram:
+        description: 'Testa solo invio Telegram (salta Gemini)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -21,14 +26,17 @@ jobs:
           python-version: '3.11'
 
       - name: Run data fetcher
+        if: ${{ inputs.solo_telegram != true }}
         run: python scripts/fetch_data.py
 
       - name: Run Macro Analyst Agent
+        if: ${{ inputs.solo_telegram != true }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python agents/macro_analyst.py
 
       - name: Run Committee Agent
+        if: ${{ inputs.solo_telegram != true }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python agents/committee.py
@@ -40,6 +48,7 @@ jobs:
         run: python scripts/notify_telegram.py
 
       - name: Commit and push updated data and reports
+        if: ${{ inputs.solo_telegram != true }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
