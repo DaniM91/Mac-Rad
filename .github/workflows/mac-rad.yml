@@ -51,6 +51,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python agents/reviewer.py
 
+      - name: Run Paper Trader
+        if: ${{ inputs.solo_telegram != true }}
+        run: python scripts/paper_trader.py
+
       - name: Send Telegram Notification
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -62,6 +66,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/raw/ reports/
-          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, notizie, report, comitato e revisione AI"
+          git add data/ reports/
+          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, notizie, AI e portafoglio virtuale"
           git push
