@@ -35,17 +35,25 @@ def main():
     with open("data/raw/latest_macro.json", "r", encoding="utf-8") as f:
         macro_data = json.load(f)
 
+    news_data = {"headlines": []}
+    if os.path.exists("data/raw/latest_news.json"):
+        with open("data/raw/latest_news.json", "r", encoding="utf-8") as f:
+            news_data = json.load(f)
+
     prompt = f"""Sei un analista macroeconomico e di materie prime.
 Analizza questi dati di mercato appena raccolti:
 {json.dumps(macro_data, indent=2)}
 
+Ecco i principali titoli di notizie macroeconomiche e sulle materie prime delle ultime ore:
+{json.dumps(news_data.get("headlines", []), indent=2, ensure_ascii=False)}
+
 Scrivi un report sintetico in italiano e in formato Markdown con esattamente queste 4 sezioni:
 1. **Quadro attuale** (riassunto numerico ordinato di tutti gli asset e indicatori presenti nel JSON)
-2. **Variazioni rilevanti** (evidenzia i movimenti giornalieri e mensili più significativi)
-3. **Lettura del ciclo** (cosa suggerisce la combinazione di energia, metalli, dollaro, volatilità e tassi su inflazione e rischio)
+2. **Variazioni rilevanti e catalizzatori** (collega i movimenti giornalieri/mensili più significativi alle notizie reali presenti nei titoli)
+3. **Lettura del ciclo** (cosa suggerisce la combinazione di energia, metalli, dollaro, volatilità, tassi e notizie su inflazione e rischio)
 4. **Segnali da monitorare** (2-3 livelli o eventi concreti da tenere d'occhio nei prossimi giorni)
 
-Sii oggettivo, concreto e non inventare dati che non sono presenti nel JSON."""
+Sii oggettivo, concreto e non inventare dati o notizie non presenti nei JSON."""
 
     report_text = call_gemini(prompt, api_key)
 
