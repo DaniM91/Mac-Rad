@@ -1,25 +1,23 @@
 # Comitato Macro Radar - 2026-12-14
 
 ## Tesi Bull
-* **Allentamento dei tassi:** Il rientro del Treasury 10Y da oltre il 5,12% al 4,859% (-26,2 pb nel mese; -2,4 pb oggi) segnala un marginale allentamento delle aspettative sui tassi, favorendo la valutazione degli asset rischiosi.
-* **Rotazione dai beni rifugio:** Il ribasso dell'Oro (-58,2 USD oggi; -167,5 USD nel mese) nonostante i rendimenti in calo evidenzia prese di profitto da livelli elevati, minor bisogno di copertura dall'inflazione e un minore ricorso ai beni rifugio.
-* **Disinflazione e tenuta del WTI:** La discesa mensile del greggio (-8,00 USD) attenua le pressioni sull'inflazione energetica globale, mentre il rimbalzo odierno (+0,52 USD a 77,72 USD) apre al consolidamento sopra area 77 USD arrestando il calo.
-* **Slancio del Gas Naturale:** Il forte balzo mensile (+0,787 USD, +25,2% circa a 3,909 USD), sostenuto dalla stagionalità, mantiene costruttivo il momentum sull'energia verso la soglia dei 4,00 USD.
+
+* **Forza del gas naturale:** Il rally mensile del Gas Naturale (+24,73% a 3,894) evidenzia una spinta strutturale nel comparto energetico che può sostenere i titoli del settore.
+* **Resilienza del petrolio:** Il WTI mostra una tenuta giornaliera (+0,14% a 77,31), segnalando un potenziale arresto dell'ipervenduto dopo la correzione mensile.
+* **Tassi decennali in flessione:** Il rendimento dell'US 10Y è sceso del 5,12% su base mensile e dello 0,49% giornaliero (a 4,859%), allentando parzialmente le condizioni finanziarie.
+* **Rischio istituzionale circoscritto:** L'assenza di un'inchiesta penale attiva da parte del DOJ sulla governance della Federal Reserve riduce la probabilità di shock normativi sistemici.
 
 ## Tesi Bear
-* **Segnali di rallentamento:** Il calo mensile del WTI (-8,00 USD, -9,3%) e del `^TNX` (-26,2 pb) riflette una domanda petrolifera più debole e un rallentamento delle prospettive di crescita.
-* **Tassi elevati:** Pur arretrando da oltre il 5,12%, il Treasury 10Y al 4,859% resta su livelli nominali storicamente elevati, con rischio di nuovo test del 5,00%.
-* **Contraddizione sull'Oro:** In controtendenza rispetto al calo dei rendimenti, l'Oro scende oggi (-58,2 USD) e nel mese (-167,5 USD, a 3.685,5 USD) per prese di profitto e minor ricorso ai beni rifugio, rischiando ulteriori vendite sotto i 3.650 USD.
-* **Divergenza energetica:** Il balzo mensile del Gas Naturale (+25,2%, vicino a 4,00 USD) contrasta col WTI debole, rendendo incerte le attese su inflazione e tassi.
-* **Scenario difensivo:** Crescita in raffreddamento, tassi alti e debolezza dell'oro impongono prudenza fino ai prossimi dati su scorte e prezzi.
+
+* **Volatilità in forte ascesa:** Il VIX balza a 24,61 (+5,85% giornaliero, +7,42% mensile), segnale inequivocabile di avversione al rischio e incertezza legata alla governance Fed e al deficit USA (+28%).
+* **Crollo degli asset ciclici:** Il Rame cede l'11,64% mensile (-1,66% a 5,299) e il greggio è in netta contrazione mensile (WTI -9,81%, Brent -8,57%), a causa del drenaggio di liquidità immobiliare provocato dai tassi elevati.
+* **Fed hawkish e dollaro dominante:** L'inflazione USA vischiosa al 3,7% e quella retail indiana al 6,17% sostengono il DXY a 105,911 (+2,28% mensile).
+* **Oro depresso:** Il dollaro forte schiaccia l'oro (-4,32% mensile a 3.686,5), annullandone il ruolo di copertura.
 
 ## Verdetto del Giudice
-**1. Sintesi del dibattito**
-Nei numeri mensili la tesi **Bear** è più solida: il calo congiunto di WTI (-8,00 USD, -9,3%) e `^TNX` (-26,2 pb) segnala un raffreddamento della domanda, mentre un rendimento al 4,859% resta restrittivo e il balzo del Gas Naturale (+25,2%) complica le attese d'inflazione. La tesi **Bull** coglie correttamente il sollievo dai picchi sopra il 5,12% e l'assenza di domanda difensiva sull'Oro (-167,5 USD nel mese), ma enfatizza eccessivamente un modesto rimbalzo giornaliero del WTI (+0,52 USD).
 
-**2. Bias prevalente**
-**Neutrale**: il rientro dei rendimenti riduce il rischio sistemico, ma greggio debole e tassi ancora elevati sconsigliano posizionamenti aggressivi.
-
-**3. Condizioni di invalidazione**
-* **Verso Costruttivo:** Discesa stabile del `^TNX` sotto il **4,85%**, confermata dai prossimi dati su prezzi e scorte, con consolidamento del WTI sopra **78 USD**.
-* **Verso Difensivo:** Ritorno del `^TNX` verso il **5,00%** (spinto da un Gas Naturale oltre **4,00 USD**) oppure rottura del WTI sotto **77 USD** e dell'Oro sotto **3.650 USD**.
+1. **Sintesi del dibattito**: La tesi Bear è decisamente più solida nei numeri. Il netto deterioramento mensile dei metalli industriali (Rame a -11,64%) e del greggio, unito al balzo del VIX a 24,61 e al rafforzamento del DXY (105,911), certifica una fase di *risk-off* guidata da condizioni finanziarie restrittive e inflazione vischiosa al 3,7%. Il rally isolato del gas naturale non basta a bilanciare la frenata ciclica generalizzata.
+2. **Bias prevalente**: Difensivo.
+3. **Condizioni di invalidazione**:
+   * Rientro del VIX stabilmente sotto area 20 e discesa dell'US Dollar Index (DXY) sotto quota 104, a conferma di un allentamento delle tensioni monetarie e istituzionali.
+   * Rottura rialzista e simultanea del WTI sopra gli 80 dollari e del rame oltre 5,50, indicando una ripresa concreta della domanda industriale.

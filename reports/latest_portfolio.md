@@ -1,8 +1,8 @@
 # Portafoglio Virtuale Macro Radar - 2026-12-14
 
-- **Valore totale:** 10000.00 € (+0.00%)
-- **Bias attivo:** Neutrale (Ribilanciato sul nuovo Bias)
-- **Cash:** 3500.00 €
-- **Oro:** 0.6783 quote (~2500.00 €)
-- **Petrolio WTI:** 25.8231 quote (~2000.00 €)
-- **Rame:** 377.0739 quote (~2000.00 €)
+- **Valore totale:** 9994.90 € (-0.05%)
+- **Bias attivo:** Difensivo (Ribilanciato sul nuovo Bias)
+- **Cash:** 4997.45 €
+- **Oro:** 1.0845 quote (~3997.96 €)
+- **Petrolio WTI:** 6.4642 quote (~499.75 €)
+- **Rame:** 94.3093 quote (~499.75 €)

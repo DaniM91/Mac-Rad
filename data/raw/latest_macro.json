@@ -1,23 +1,23 @@
 {
-  "timestamp_utc": "2026-12-14 21:58:21 UTC",
+  "timestamp_utc": "2026-12-14 22:13:56 UTC",
   "assets": {
     "WTI Crude Oil": {
       "symbol": "CL=F",
-      "price": 77.45,
-      "daily_change_pct": 0.32,
-      "monthly_change_pct": -9.65
+      "price": 77.31,
+      "daily_change_pct": 0.14,
+      "monthly_change_pct": -9.81
     },
     "Natural Gas": {
       "symbol": "NG=F",
-      "price": 3.899,
-      "daily_change_pct": -1.81,
-      "monthly_change_pct": 24.89
+      "price": 3.894,
+      "daily_change_pct": -1.94,
+      "monthly_change_pct": 24.73
     },
     "Gold": {
       "symbol": "GC=F",
-      "price": 3685.9,
-      "daily_change_pct": -1.54,
-      "monthly_change_pct": -4.34
+      "price": 3686.5,
+      "daily_change_pct": -1.53,
+      "monthly_change_pct": -4.32
     },
     "US 10Y Treasury": {
       "symbol": "^TNX",
@@ -27,21 +27,21 @@
     },
     "Brent Crude Oil": {
       "symbol": "BZ=F",
-      "price": 84.61,
-      "daily_change_pct": -0.19,
-      "monthly_change_pct": -8.47
+      "price": 84.52,
+      "daily_change_pct": -0.29,
+      "monthly_change_pct": -8.57
     },
     "Copper": {
       "symbol": "HG=F",
-      "price": 5.304,
-      "daily_change_pct": -1.59,
-      "monthly_change_pct": -11.57
+      "price": 5.299,
+      "daily_change_pct": -1.66,
+      "monthly_change_pct": -11.64
     },
     "US Dollar Index (DXY)": {
       "symbol": "DX-Y.NYB",
-      "price": 105.923,
-      "daily_change_pct": 0.39,
-      "monthly_change_pct": 2.29
+      "price": 105.911,
+      "daily_change_pct": 0.38,
+      "monthly_change_pct": 2.28
     },
     "VIX Volatility": {
       "symbol": "^VIX",

@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-14 21:58:24 UTC",
+  "timestamp_utc": "2026-12-14 22:13:59 UTC",
   "count": 18,
   "headlines": [
     {
@@ -74,6 +74,11 @@
     },
     {
       "source": "Google News Macro",
+      "title": "The Justice Department has no active criminal investigation into Federal Reserve governor Lisa Cook, the White House told her lawyers.\n\nCook’s attorney said that disclosure undercuts President Trump’s case against her. - Facebook",
+      "published": "Mon, 14 Dec 2026 19:39:16 GMT"
+    },
+    {
+      "source": "Google News Macro",
       "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
       "published": "Mon, 14 Dec 2026 19:19:33 GMT"
     },
@@ -86,11 +91,6 @@
       "source": "Google News Macro",
       "title": "White House kicks off probe of Fed's Cook in move that could reshape central bank - Politico",
       "published": "Mon, 14 Dec 2026 17:08:00 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV",
-      "published": "Mon, 14 Dec 2026 17:08:37 GMT"
     }
   ]
 }

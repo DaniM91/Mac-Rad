@@ -1,35 +1,46 @@
 # Macro Radar Report - 2026-12-14
 
-*Aggiornamento dati al: 14 dicembre 2026, 20:30:46 UTC*
-
-### 1. Quadro attuale
-
-| Indicatore | Simbolo | Valore attuale | Variazione giornaliera | Variazione mensile |
-| :--- | :--- | :--- | :--- | :--- |
-| **Petrolio WTI** | `CL=F` | 77,72 USD | +0,52 USD | -8,00 USD |
-| **Gas Naturale** | `NG=F` | 3,909 USD | -0,062 USD | +0,787 USD |
-| **Oro** | `GC=F` | 3.685,5 USD | -58,2 USD | -167,5 USD |
-| **Treasury USA 10Y** | `^TNX` | 4,859% | -0,024 punti % | -0,262 punti % |
+Di seguito l’analisi macroeconomica e sulle materie prime basata sui dati raccolti al **14 dicembre 2026 (22:13:56 UTC)**.
 
 ---
 
-### 2. Variazioni rilevanti
+### 1. Quadro attuale
 
-* **Movimenti giornalieri:** La flessione più marcata riguarda l'**Oro**, che cede 58,2 USD (-1,55% circa), seguito dal **Gas Naturale** in calo di 0,062 USD (-1,56% circa). Il **WTI** mostra un moderato rimbalzo (+0,52 USD, +0,67% circa), mentre il **Treasury 10Y** scende leggermente di 2,4 punti base (-0,024%).
-* **Movimenti mensili:** Emerge una forte divergenza nel comparto energetico. Il **Gas Naturale** registra un balzo mensile di +0,787 USD (+25,2% circa, salendo da area 3,122 USD), mentre il **WTI** perde 8,00 USD (-9,3% circa, scendendo da area 85,72 USD). Sul fronte obbligazionario, il rendimento del **Treasury 10Y** arretra di 26,2 punti base (-0,262%, scendendo da oltre il 5,12% sotto il 4,86%). Anche l'**Oro** accumula un ribasso mensile significativo (-167,5 USD, -4,35% circa).
+| Asset / Indicatore | Simbolo | Prezzo / Livello | Variazione Giornaliera | Variazione Mensile |
+| :--- | :--- | :---: | :---: | :---: |
+| **WTI Crude Oil** | `CL=F` | 77,31 | +0,14% | -9,81% |
+| **Brent Crude Oil** | `BZ=F` | 84,52 | -0,29% | -8,57% |
+| **Natural Gas** | `NG=F` | 3,894 | -1,94% | +24,73% |
+| **Gold** | `GC=F` | 3.686,5 | -1,53% | -4,32% |
+| **Copper** | `HG=F` | 5,299 | -1,66% | -11,64% |
+| **US 10Y Treasury** | `^TNX` | 4,859 | -0,49% | -5,12% |
+| **US Dollar Index (DXY)** | `DX-Y.NYB` | 105,911 | +0,38% | +2,28% |
+| **VIX Volatility** | `^VIX` | 24,61 | +5,85% | +7,42% |
+
+---
+
+### 2. Variazioni rilevanti e catalizzatori
+
+* **Impennata della volatilità (VIX +5,85% giornaliero, +7,42% mensile):** Il forte rialzo a 24,61 riflette il clima di incertezza istituzionale e di politica monetaria negli Stati Uniti. Le notizie delle ultime ore evidenziano le tensioni attorno alla governance della Federal Reserve (il caso della governatrice Lisa Cook, l'indagine avviata dalla Casa Bianca nonostante l'assenza di un'inchiesta penale attiva da parte del DOJ e il coinvolgimento atteso di Warsh) insieme ai timori sul deficit federale USA (+28% annuo a novembre per il peso degli interessi sul debito) e sul controllo della curva dei rendimenti da parte della Fed.
+* **Dollaro in rialzo (+0,38% giornaliero, +2,28% mensile) e Oro in calo (-1,53% giornaliero, -4,32% mensile):** Come riportato da *Reuters*, la forza del biglietto verde e le scommesse su una Fed più restrittiva (*hawkish*) — alimentate anche dalle pressioni sui prezzi energetici e da un'inflazione USA ancora al 3,7% annuo — stanno penalizzando l'oro.
+* **Debolezza dei metalli industriali e del greggio su base mensile (Rame -11,64%, WTI -9,81%, Brent -8,57%):** Il rame prosegue la fase ribassista anche su base giornaliera (-1,66%), mentre il petrolio chiude la seduta sostanzialmente piatto. Il calo mensile di questi asset ciclici si inserisce in un contesto in cui l'aumento dei tassi di interesse sta drenando liquidità nel settore immobiliare e delle *commodity real estate*, come evidenziato dai commenti degli operatori raccolti da CNBC.
+* **Gas Naturale (-1,94% giornaliero, +24,73% mensile):** Il contratto segna un ritracciamento giornaliero dopo il marcato rally dell'ultimo mese, restando comunque il principale contributore alla componente di rialzo energetico citata nelle aspettative sui tassi.
+* **US 10Y Treasury (-0,49% giornaliero a 4,859%):** Nonostante il calo su base mensile (-5,12%) e la lieve flessione odierna, il rendimento resta su livelli elevati, stretto tra la domanda difensiva legata al picco di volatilità e le pressioni strutturali derivanti dall'espansione del deficit USA.
 
 ---
 
 ### 3. Lettura del ciclo
 
-* **Energia e inflazione:** Il calo mensile del WTI (-8,00 USD) attenua le pressioni sulle aspettative d'inflazione energetica globale e può riflettere una domanda petrolifera più debole o un riequilibrio dell'offerta. Il rialzo parallelo del Gas Naturale (+0,787 USD nel mese, a ridosso di 3,91 USD) appare invece più legato a dinamiche stagionali tipiche di metà dicembre che a un surriscaldamento industriale generalizzato.
-* **Tassi e crescita:** Il rientro del rendimento decennale USA da sopra il 5,12% al 4,859% (-26,2 pb nel mese) è coerente con il raffreddamento del petrolio e segnala un allentamento marginale delle aspettative sui tassi o un modesto rallentamento delle prospettive di crescita, pur restando su livelli nominali storicamente elevati.
-* **Oro e propensione al rischio:** In condizioni ordinarie, il calo dei rendimenti reali/nominali tende a sostenere l'oro. Il fatto che l'Oro scenda sia su base giornaliera (-58,2 USD) sia su base mensile (-167,5 USD) nonostante la discesa del Treasury 10Y suggerisce prese di profitto da livelli molto alti (3.685,5 USD), minore necessità di copertura dall'inflazione (in linea con il WTI debole) e un minore ricorso ai beni rifugio.
+La combinazione dei dati di mercato e delle notizie delinea un contesto di **condizioni finanziarie restrittive unite a persistenza inflazionistica e nervosismo istituzionale**:
+
+* **Inflazione vischiosa e Fed restrittiva:** Con l'inflazione annua statunitense ferma al 3,7% (nonostante il calo mensile di novembre) e l'inflazione *retail* in India salita al 6,17% (pur sotto le attese), il mercato continua a prezzare un orientamento *hawkish* della Federal Reserve. Questo sostiene il Dollaro (area 105,9) e mantiene i tassi decennali vicino al 4,86%, comprimendo le valutazioni dell'oro.
+* **Frenata ciclica e tensioni di liquidità:** La netta contrazione mensile di Rame (-11,64%) e Petrolio (WTI -9,81%, Brent -8,57%) indica un raffreddamento delle aspettative sulla domanda industriale ed energetica globale (con la sola eccezione del gas naturale), coerente con le segnalazioni di carenza di liquidità causata dai tassi elevati.
+* **Avversione al rischio:** Un VIX a 24,61 in contemporanea con un dollaro forte e cali su oro e rame segnala una fase di *risk-off* guidata non da uno shock deflazionistico, bensì dal timore di tassi alti più a lungo, squilibri fiscali USA (deficit in aumento del 28%) e incertezza sull'assetto futuro della banca centrale.
 
 ---
 
 ### 4. Segnali da monitorare
 
-1. **Soglie chiave sull'energia (WTI a 77–78 USD e Gas Naturale a 4,00 USD):** Verificare se il rimbalzo giornaliero del WTI (+0,52 USD) permette di consolidare sopra area 77 USD arrestando la discesa mensile, e se il Gas Naturale riuscirà a superare la soglia psicologica dei 4,00 USD dopo la lieve correzione odierna (-0,062 USD).
-2. **Tenuta dell'Oro e direzione del Treasury 10Y:** Osservare se le vendite sull'Oro proseguiranno sotto i 3.650 USD e monitorare se il rendimento del `^TNX` si stabilizzerà sotto il 4,85% o tornerà a testare la soglia del 5,00% persa nell'ultimo mese.
-3. **Dati su scorte energetiche e inflazione:** Tenere sotto osservazione i prossimi rilasci settimanali sulle scorte USA di petrolio e gas naturale e i nuovi dati sui prezzi al consumo/produzione, per capire se la divergenza tra greggio debole e gas forte influenzerà le aspettative sui tassi.
+1. **Sviluppi sulla governance della Fed e tenuta del VIX (area 25):** Seguire l'evoluzione del caso Lisa Cook e le eventuali dichiarazioni di Warsh. Un'ulteriore escalation politica attorno alla banca centrale potrebbe spingere il VIX stabilmente sopra quota 25, amplificando la volatilità cross-asset.
+2. **Dinamica del rendimento US 10Y (4,859%) e del Dollar Index (105,911):** Verificare se i timori sul deficit USA e la presunta perdita di controllo della curva dei rendimenti riporteranno il decennale verso la soglia psicologica del 5,0%, scenario che rafforzerebbe ulteriormente il DXY mantenendo sotto pressione oro (3.686,5) e asset reali.
+3. **Divergenza tra Gas Naturale e asset ciclici (Rame / Greggio):** Monitorare se il rally mensile del gas naturale (+24,73%) troverà continuità riaccendendo i timori inflazionistici, oppure se la debolezza strutturale di rame (5,299) e WTI (77,31) prevarrà come segnale di ulteriore deterioramento della domanda industriale.
