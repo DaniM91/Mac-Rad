@@ -6,10 +6,15 @@ from datetime import datetime, timezone
 # Soglie personalizzabili
 DAILY_MOVE_THRESHOLD_PCT = 3.0
 VIX_THRESHOLD = 25.0
+DASHBOARD_URL = "https://danim91.github.io/Mac-Rad/"
 
 def send_telegram_message(token, chat_id, text):
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    payload = {"chat_id": chat_id, "text": text}
+    payload = {
+        "chat_id": chat_id,
+        "text": text,
+        "disable_web_page_preview": True,
+    }
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
         url,
@@ -55,9 +60,13 @@ def main():
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     if alerts:
         body = "\n".join(alerts)
-        message = f"🚨 ALERT MACRO RADAR ({now_utc})\n\n{body}\n\nControlla la Dashboard per i dettagli."
+        message = f"🚨 ALERT MACRO RADAR ({now_utc})\n\n{body}\n\n📊 Dashboard: {DASHBOARD_URL}"
     else:
-        message = f"✅ TEST ALERT MACRO RADAR ({now_utc})\n\nNessuna soglia critica superata al momento (soglie: ±{DAILY_MOVE_THRESHOLD_PCT}% o VIX a {VIX_THRESHOLD})."
+        message = (
+            f"✅ TEST ALERT MACRO RADAR ({now_utc})\n\n"
+            f"Nessuna soglia critica superata al momento (soglie: ±{DAILY_MOVE_THRESHOLD_PCT}% o VIX a {VIX_THRESHOLD}).\n\n"
+            f"📊 Dashboard: {DASHBOARD_URL}"
+        )
 
     send_telegram_message(token, chat_id, message)
     print("Alert Telegram inviato con successo.")
