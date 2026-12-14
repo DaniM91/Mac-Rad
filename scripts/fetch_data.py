@@ -1,6 +1,7 @@
 import csv
 import json
 import os
+import time
 import urllib.request
 from datetime import datetime, timezone
 
@@ -10,11 +11,23 @@ SERIES = {
     "breakeven_inflation_10y_pct": "T10YIE",
 }
 
-def fetch_fred_series(series_id):
+def fetch_fred_series(series_id, retries=3):
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as response:
-        lines = response.read().decode("utf-8").splitlines()
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+    req = urllib.request.Request(url, headers=headers)
+
+    for attempt in range(1, retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                lines = response.read().decode("utf-8").splitlines()
+            break
+        except Exception as e:
+            if attempt == retries:
+                raise e
+            print(f"Tentativo {attempt} fallito per {series_id}, riprovo tra 5 secondi...")
+            time.sleep(5)
 
     valid_rows = []
     for row in csv.reader(lines[1:]):
@@ -42,6 +55,7 @@ def main():
 
     for name, series_id in SERIES.items():
         results["indicators"][name] = fetch_fred_series(series_id)
+        time.sleep(2)
 
     with open("data/raw/latest_macro.json", "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2)
