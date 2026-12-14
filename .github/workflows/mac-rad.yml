@@ -29,6 +29,10 @@ jobs:
         if: ${{ inputs.solo_telegram != true }}
         run: python scripts/fetch_data.py
 
+      - name: Run news fetcher
+        if: ${{ inputs.solo_telegram != true }}
+        run: python scripts/fetch_news.py
+
       - name: Run Macro Analyst Agent
         if: ${{ inputs.solo_telegram != true }}
         env:
@@ -52,6 +56,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/raw/latest_macro.json reports/
-          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, report e comitato AI"
+          git add data/raw/ reports/
+          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, notizie, report e comitato AI"
           git push
