@@ -2,14 +2,20 @@ import json
 import os
 import urllib.request
 
+DASHBOARD_URL = "https://danim91.github.io/Mac-Rad/"
+
 def send_telegram_message(token, chat_id, text):
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    if len(text) > 4000:
-        text = text[:3990] + "\n...[tagliato]"
+    footer = f"\n\n📊 Dashboard: {DASHBOARD_URL}"
+    max_body = 4000 - len(footer)
+
+    if len(text) > max_body:
+        text = text[:max_body - 15] + "\n...[tagliato]"
 
     payload = {
         "chat_id": chat_id,
-        "text": text
+        "text": text + footer,
+        "disable_web_page_preview": True,
     }
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
