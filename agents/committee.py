@@ -4,7 +4,7 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 
-def call_gemini(prompt, api_key):
+def call_gemini(prompt, api_key, retries=3):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}]
@@ -16,9 +16,16 @@ def call_gemini(prompt, api_key):
         headers={"Content-Type": "application/json"},
         method="POST"
     )
-    with urllib.request.urlopen(req, timeout=180) as response:
-        result = json.loads(response.read().decode("utf-8"))
-    return result["candidates"][0]["content"]["parts"][0]["text"]
+    for attempt in range(1, retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=180) as response:
+                result = json.loads(response.read().decode("utf-8"))
+            return result["candidates"][0]["content"]["parts"][0]["text"]
+        except Exception as e:
+            if attempt == retries:
+                raise e
+            print(f"Tentativo {attempt} fallito ({e}), riprovo tra 15 secondi...")
+            time.sleep(15)
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
