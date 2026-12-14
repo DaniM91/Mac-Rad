@@ -28,10 +28,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python agents/macro_analyst.py
 
+      - name: Run Committee Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agents/committee.py
+
       - name: Commit and push updated data and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/raw/latest_macro.json reports/
-          git diff --staged --quiet || git commit -m "Aggiornamento dati macro e report AI"
+          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, report e comitato AI"
           git push
