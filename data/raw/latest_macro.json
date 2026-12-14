@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14 20:08:23",
+  "updated_at_utc": "2026-12-14 20:30:46",
   "indicators": {
     "wti_oil_usd": {
       "symbol": "CL=F",
@@ -11,23 +11,23 @@
     "natural_gas_usd": {
       "symbol": "NG=F",
       "date": "2026-12-14",
-      "value": 3.915,
-      "daily_change": -0.056,
-      "monthly_change": 0.793
+      "value": 3.909,
+      "daily_change": -0.062,
+      "monthly_change": 0.787
     },
     "gold_usd": {
       "symbol": "GC=F",
       "date": "2026-12-14",
-      "value": 3685.3,
-      "daily_change": -58.3999,
-      "monthly_change": -167.7
+      "value": 3685.5,
+      "daily_change": -58.2,
+      "monthly_change": -167.5
     },
     "us_10y_yield_pct": {
       "symbol": "^TNX",
       "date": "2026-12-14",
-      "value": 4.861,
-      "daily_change": -0.022,
-      "monthly_change": -0.26
+      "value": 4.859,
+      "daily_change": -0.024,
+      "monthly_change": -0.262
     }
   }
 }
