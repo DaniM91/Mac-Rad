@@ -1,0 +1,33 @@
+{
+  "updated_at_utc": "2026-12-14 19:50:59",
+  "indicators": {
+    "wti_oil_usd": {
+      "symbol": "CL=F",
+      "date": "2026-12-14",
+      "value": 77.67,
+      "daily_change": 0.47,
+      "monthly_change": -8.05
+    },
+    "natural_gas_usd": {
+      "symbol": "NG=F",
+      "date": "2026-12-14",
+      "value": 3.931,
+      "daily_change": -0.04,
+      "monthly_change": 0.809
+    },
+    "gold_usd": {
+      "symbol": "GC=F",
+      "date": "2026-12-14",
+      "value": 3684.8999,
+      "daily_change": -58.8,
+      "monthly_change": -168.1001
+    },
+    "us_10y_yield_pct": {
+      "symbol": "^TNX",
+      "date": "2026-12-14",
+      "value": 4.855,
+      "daily_change": -0.028,
+      "monthly_change": -0.266
+    }
+  }
+}
