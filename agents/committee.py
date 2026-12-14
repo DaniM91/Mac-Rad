@@ -16,7 +16,7 @@ def call_gemini(prompt, api_key):
         headers={"Content-Type": "application/json"},
         method="POST"
     )
-    with urllib.request.urlopen(req, timeout=60) as response:
+    with urllib.request.urlopen(req, timeout=180) as response:
         result = json.loads(response.read().decode("utf-8"))
     return result["candidates"][0]["content"]["parts"][0]["text"]
 
