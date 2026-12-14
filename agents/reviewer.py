@@ -5,28 +5,41 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 
-def call_gemini(prompt, api_key, retries=3):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:generateContent?key={api_key}"
+MODELS = [
+    "gemini-4-hydrogen",
+    "gemini-2.5-flash",
+    "gemini-2.0-flash",
+]
+
+def call_gemini(prompt, api_key, retries_per_model=2):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}]
     }
     data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=data,
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
-    for attempt in range(1, retries + 1):
-        try:
-            with urllib.request.urlopen(req, timeout=180) as response:
-                result = json.loads(response.read().decode("utf-8"))
-            return result["candidates"][0]["content"]["parts"][0]["text"]
-        except Exception as e:
-            if attempt == retries:
-                raise e
-            print(f"Tentativo {attempt} fallito ({e}), riprovo tra 30 secondi...")
-            time.sleep(30)
+    last_error = None
+
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        req = urllib.request.Request(
+            url,
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        for attempt in range(1, retries_per_model + 1):
+            try:
+                with urllib.request.urlopen(req, timeout=180) as response:
+                    result = json.loads(response.read().decode("utf-8"))
+                print(f"Risposta ricevuta dal modello: {model}")
+                return result["candidates"][0]["content"]["parts"][0]["text"]
+            except Exception as e:
+                last_error = e
+                print(f"[{model}] Tentativo {attempt}/{retries_per_model} fallito ({e})")
+                if attempt < retries_per_model:
+                    time.sleep(15)
+        print("Passo al modello di riserva successivo...")
+
+    raise last_error
 
 def find_past_committee(min_days_old=5):
     today = datetime.now(timezone.utc).date()
