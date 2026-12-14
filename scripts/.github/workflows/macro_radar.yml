@@ -2,8 +2,8 @@ name: Macro Radar
 
 on:
   schedule:
-    - cron: '0 6 * * 1-5' # Dal lunedì al venerdì alle 06:00 UTC
-  workflow_dispatch:      # Ti permette di avviarlo a mano quando vuoi
+    - cron: '0 6 * * 1-5'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,10 +23,15 @@ jobs:
       - name: Run data fetcher
         run: python scripts/fetch_data.py
 
-      - name: Commit and push updated data
+      - name: Run Macro Analyst Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agents/macro_analyst.py
+
+      - name: Commit and push updated data and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/raw/latest_macro.json
-          git diff --staged --quiet || git commit -m "Aggiornamento automatico dati macro"
+          git add data/raw/latest_macro.json reports/
+          git diff --staged --quiet || git commit -m "Aggiornamento dati macro e report AI"
           git push
