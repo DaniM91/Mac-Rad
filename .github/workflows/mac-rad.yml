@@ -55,6 +55,10 @@ jobs:
         if: ${{ inputs.solo_telegram != true }}
         run: python scripts/paper_trader.py
 
+      - name: Build Web Dashboard
+        if: ${{ inputs.solo_telegram != true }}
+        run: python scripts/build_dashboard.py
+
       - name: Send Telegram Notification
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -66,6 +70,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ reports/
-          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, notizie, AI e portafoglio virtuale"
+          git add data/ reports/ docs/
+          git diff --staged --quiet || git commit -m "Aggiornamento dati macro, notizie, AI, portafoglio e dashboard"
           git push
