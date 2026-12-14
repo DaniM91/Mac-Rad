@@ -35,12 +35,20 @@ def main():
     with open("reports/latest_report.md", "r", encoding="utf-8") as f:
         analyst_report = f.read()
 
+    memory_context = "Nessuna revisione storica disponibile ancora."
+    if os.path.exists("reports/memory_log.md"):
+        with open("reports/memory_log.md", "r", encoding="utf-8") as f:
+            memory_context = f.read()[:2000]
+
     # Pausa di sicurezza dopo l'Analista per non saturare il limite al minuto
     time.sleep(10)
 
     committee_prompt = f"""Simula un comitato d'investimento composto da 3 ruoli distinti basandoti SOLO su questo report macro e materie prime:
 
 {analyst_report}
+
+MEMORIA STORICA (lezioni dalle revisioni passate, usale per calibrare meglio il giudizio):
+{memory_context}
 
 Scrivi in italiano e in formato Markdown esattamente queste 3 sezioni:
 
