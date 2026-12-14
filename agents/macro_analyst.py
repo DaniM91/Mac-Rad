@@ -40,9 +40,9 @@ Analizza questi dati di mercato appena raccolti:
 {json.dumps(macro_data, indent=2)}
 
 Scrivi un report sintetico in italiano e in formato Markdown con esattamente queste 4 sezioni:
-1. **Quadro attuale** (riassunto numerico ordinato di WTI, Gas Naturale, Oro e Treasury 10Y)
+1. **Quadro attuale** (riassunto numerico ordinato di tutti gli asset e indicatori presenti nel JSON)
 2. **Variazioni rilevanti** (evidenzia i movimenti giornalieri e mensili più significativi)
-3. **Lettura del ciclo** (cosa suggerisce la combinazione di energia, oro e tassi su inflazione e rischio)
+3. **Lettura del ciclo** (cosa suggerisce la combinazione di energia, metalli, dollaro, volatilità e tassi su inflazione e rischio)
 4. **Segnali da monitorare** (2-3 livelli o eventi concreti da tenere d'occhio nei prossimi giorni)
 
 Sii oggettivo, concreto e non inventare dati che non sono presenti nel JSON."""
