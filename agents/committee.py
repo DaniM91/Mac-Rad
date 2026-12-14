@@ -24,8 +24,8 @@ def call_gemini(prompt, api_key, retries=3):
         except Exception as e:
             if attempt == retries:
                 raise e
-            print(f"Tentativo {attempt} fallito ({e}), riprovo tra 15 secondi...")
-            time.sleep(15)
+            print(f"Tentativo {attempt} fallito ({e}), riprovo tra 30 secondi...")
+            time.sleep(30)
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -35,50 +35,31 @@ def main():
     with open("reports/latest_report.md", "r", encoding="utf-8") as f:
         analyst_report = f.read()
 
-    bull_prompt = f"""Sei l'analista BULL (rialzista/ottimista) di un comitato d'investimento.
-Leggi questo report macro e materie prime:
+    # Pausa di sicurezza dopo l'Analista per non saturare il limite al minuto
+    time.sleep(10)
+
+    committee_prompt = f"""Simula un comitato d'investimento composto da 3 ruoli distinti basandoti SOLO su questo report macro e materie prime:
+
 {analyst_report}
 
-Scrivi in italiano (massimo 150 parole, punti elenco) gli argomenti più forti a favore di uno scenario costruttivo/rialzista su energia e asset rischiosi basandoti SOLO sui dati presenti."""
+Scrivi in italiano e in formato Markdown esattamente queste 3 sezioni:
 
-    bull_view = call_gemini(bull_prompt, api_key)
-    time.sleep(2)
+## Tesi Bull
+(Massimo 120 parole, punti elenco: gli argomenti più forti a favore di uno scenario costruttivo/rialzista su energia e asset rischiosi.)
 
-    bear_prompt = f"""Sei l'analista BEAR (ribassista/difensivo) di un comitato d'investimento.
-Leggi questo report macro e materie prime:
-{analyst_report}
+## Tesi Bear
+(Massimo 120 parole, punti elenco: i rischi principali, le contraddizioni e gli argomenti a favore di uno scenario difensivo/ribassista.)
 
-Scrivi in italiano (massimo 150 parole, punti elenco) i rischi principali, le contraddizioni e gli argomenti a favore di uno scenario difensivo/ribassista basandoti SOLO sui dati presenti."""
+## Verdetto del Giudice
+(Massimo 180 parole con:
+1. **Sintesi del dibattito**: quale tesi è oggi più solida nei numeri
+2. **Bias prevalente**: Costruttivo / Neutrale / Difensivo
+3. **Condizioni di invalidazione**: 2 eventi o livelli concreti che farebbero cambiare idea)"""
 
-    bear_view = call_gemini(bear_prompt, api_key)
-    time.sleep(2)
-
-    judge_prompt = f"""Sei il GIUDICE (Chief Investment Officer) del comitato.
-Hai davanti il report iniziale e le due tesi opposte:
-
-REPORT:
-{analyst_report}
-
-TESI BULL:
-{bull_view}
-
-TESI BEAR:
-{bear_view}
-
-Scrivi in italiano un verdetto sintetico (massimo 200 parole) con:
-1. **Sintesi del dibattito** (quale delle due tesi è oggi più solida nei numeri)
-2. **Bias prevalente** (Costruttivo / Neutrale / Difensivo)
-3. **Condizioni di invalidazione** (2 eventi o livelli concreti che ti farebbero cambiare idea)"""
-
-    judge_verdict = call_gemini(judge_prompt, api_key)
+    committee_text = call_gemini(committee_prompt, api_key)
 
     today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    full_doc = (
-        f"# Comitato Macro Radar - {today_str}\n\n"
-        f"## Tesi Bull\n{bull_view}\n\n"
-        f"## Tesi Bear\n{bear_view}\n\n"
-        f"## Verdetto del Giudice\n{judge_verdict}\n"
-    )
+    full_doc = f"# Comitato Macro Radar - {today_str}\n\n{committee_text}\n"
 
     with open("reports/latest_committee.md", "w", encoding="utf-8") as f:
         f.write(full_doc)
