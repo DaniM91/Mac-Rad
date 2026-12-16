@@ -1,7 +1,27 @@
 {
-  "timestamp_utc": "2026-12-14 22:13:59 UTC",
+  "timestamp_utc": "2026-12-16 01:54:40 UTC",
   "count": 18,
   "headlines": [
+    {
+      "source": "CNBC Economy",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "published": "Wed, 16 Dec 2026 01:30:39 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "The economy isn't doing Main Street many favors",
+      "published": "Tue, 15 Dec 2026 17:00:32 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "published": "Tue, 15 Dec 2026 15:45:12 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "published": "Tue, 15 Dec 2026 03:30:00 GMT"
+    },
     {
       "source": "CNBC Economy",
       "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -13,24 +33,14 @@
       "published": "Mon, 14 Dec 2026 14:21:00 GMT"
     },
     {
-      "source": "CNBC Economy",
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "published": "Mon, 14 Dec 2026 13:08:20 GMT"
+      "source": "CNBC Commodities",
+      "title": "Thor Equities' Joseph Sitt breaks down his outlook on New York real estate, wealth tax plans",
+      "published": "Tue, 15 Dec 2026 17:00:39 GMT"
     },
     {
-      "source": "CNBC Economy",
-      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-      "published": "Fri, 11 Dec 2026 20:37:45 GMT"
-    },
-    {
-      "source": "CNBC Economy",
-      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "published": "Thu, 10 Dec 2026 19:51:51 GMT"
-    },
-    {
-      "source": "CNBC Economy",
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "published": "Thu, 10 Dec 2026 22:57:36 GMT"
+      "source": "CNBC Commodities",
+      "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "published": "Tue, 15 Dec 2026 16:17:11 GMT"
     },
     {
       "source": "CNBC Commodities",
@@ -53,44 +63,34 @@
       "published": "Fri, 11 Dec 2026 17:46:22 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "Fed may be losing control of the yield curve: Strategist",
-      "published": "Fri, 11 Dec 2026 06:34:29 GMT"
-    },
-    {
-      "source": "CNBC Commodities",
-      "title": "Cain CEO Goldstein says higher rates are causing a ‘lack of liquidity’ in commodity real estate",
-      "published": "Thu, 10 Dec 2026 16:47:48 GMT"
+      "source": "Google News Macro",
+      "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
+      "published": "Tue, 15 Dec 2026 12:00:55 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her - CNBC",
-      "published": "Mon, 14 Dec 2026 10:00:01 GMT"
+      "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
+      "published": "Tue, 15 Dec 2026 21:02:00 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook - PBS",
-      "published": "Mon, 14 Dec 2026 16:15:09 GMT"
+      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs - CNBC",
+      "published": "Tue, 15 Dec 2026 12:45:08 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "The Justice Department has no active criminal investigation into Federal Reserve governor Lisa Cook, the White House told her lawyers.\n\nCook’s attorney said that disclosure undercuts President Trump’s case against her. - Facebook",
-      "published": "Mon, 14 Dec 2026 19:39:16 GMT"
+      "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves - WSJ",
+      "published": "Tue, 15 Dec 2026 07:01:00 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
-      "published": "Mon, 14 Dec 2026 19:19:33 GMT"
+      "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters",
+      "published": "Tue, 15 Dec 2026 21:02:08 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "White House kicks off probe of Fed's Cook in move that could reshape central bank - Politico",
-      "published": "Mon, 14 Dec 2026 17:08:00 GMT"
+      "title": "RBA sells nearly half of its gold reserves, maintains 10% position - Kitco",
+      "published": "Tue, 15 Dec 2026 21:41:02 GMT"
     }
   ]
 }
