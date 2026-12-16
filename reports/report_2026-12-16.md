@@ -1,46 +1,44 @@
 # Macro Radar Report - 2026-12-16
 
-Ecco il report sintetico basato sui dati e sulle notizie fornite:
-
 ### 1. Quadro attuale
 
-| Asset / Indicatore | Simbolo | Livello / Prezzo | Var. Giornaliera | Var. Mensile |
+Riepilogo dei prezzi e delle variazioni registrate al 16 dicembre 2026 (16:41:45 UTC):
+
+| Asset / Indicatore | Simbolo | Ultimo Prezzo | Var. Giornaliera (%) | Var. Mensile (%) |
 | :--- | :--- | :--- | :--- | :--- |
-| **WTI Crude Oil** | `CL=F` | 76,40 $ | -1,44% | -10,87% |
-| **Brent Crude Oil** | `BZ=F` | 82,22 $ | -3,02% | -11,06% |
-| **Natural Gas** | `NG=F` | 3,917 $ | -0,56% | +25,46% |
-| **Gold** | `GC=F` | 3.706,90 $ | +0,47% | -3,79% |
-| **Copper (Rame)** | `HG=F` | 5,282 $ | +0,91% | -11,92% |
-| **US 10Y Treasury Yield** | `^TNX` | 4,839% | -0,41% | -5,51% |
-| **US Dollar Index (DXY)** | `DX-Y.NYB` | 105,83 | -0,08% | +2,20% |
-| **VIX Volatility** | `^VIX` | 25,40 | +3,21% | +10,87% |
+| **WTI Crude Oil** | `CL=F` | $77,95 | +2,46% | -9,06% |
+| **Brent Crude Oil** | `BZ=F` | $84,06 | +1,07% | -9,07% |
+| **Natural Gas** | `NG=F` | $3,944 | +2,39% | +26,33% |
+| **Copper (Rame)** | `HG=F` | $5,292 | +0,92% | -11,77% |
+| **Gold (Oro)** | `GC=F` | $3.636,80 | -2,71% | -5,61% |
+| **US 10Y Treasury** | `^TNX` | 4,863% | +0,50% | -5,04% |
+| **US Dollar Index (DXY)** | `DX-Y.NYB` | 106,573 | +0,81% | +2,92% |
+| **VIX Volatility** | `^VIX` | 25,27 | -0,51% | +10,30% |
 
 ---
 
 ### 2. Variazioni rilevanti e catalizzatori
 
-* **Petrolifero sotto pressione (Brent -3,02% d, WTI -1,44% d):** Il ribasso mensile a doppia cifra (~ -11%) di Brent e WTI trova riscontro nel deterioramento macroeconomico globale. In particolare, pesano i dati cinesi di novembre inferiori alle attese e il marcato rallentamento delle esportazioni giapponesi, che confermano un indebolimento della domanda asiatica.
-* **Gas Naturale in divergenza energetica (+25,46% m):** Nonostante la correzione intraday (-0,56%), il gas naturale consolida un forte rialzo su base mensile, muovendosi in controtendenza rispetto ai prodotti petroliferi.
-* **Metalli tra fondamentali industriali e mosse delle banche centrali:** 
-  * Il **Rame** recupera terreno giornaliero (+0,91%), ma sconta una flessione mensile del -11,92%, zavorrato dal quadro congiunturale debole in Cina.
-  * L'**Oro** (+0,47% intraday a 3.706,90 $) cerca stabilizzazione dopo il calo mensile (-3,79%), impattato sia dalla forza strutturale del biglietto verde sia dalla vendita straordinaria di quasi metà delle riserve auree da parte della Reserve Bank of Australia (RBA).
-* **Volatilità e dinamica tassi/dollaro:** 
-  * Il **VIX sale a 25,40 (+3,21% d, +10,87% m)**, confermando una fase di accentuata avversione al rischio.
-  * I rendimenti del **Treasury decennale restano elevati (4,839%)** e il **DXY solido sopra quota 105,80**, sostenuti dalle dichiarazioni marcatamente *hawkish* di John Williams (Fed di New York), che ha prospettato ulteriori rialzi dei tassi nel 2027, e da dati sui prezzi alla produzione (PPI) che mostrano un'inflazione core mensile in rialzo dello 0,4%.
+* **Flessione dell'Oro (-2,71% die, -5,61% m/m):** Il metallo prezioso scende bruscamente a $3.636,80, appesantito dal rafforzamento dell'indice del dollaro (+0,81% a 106,573) e dalla notizia che l'Australia ha liquidato metà delle proprie riserve auree.
+* **Dollaro e Rendimenti Governativi sostenuti da inflazione core persistente:** Il DXY tocca 106,573 (+2,92% mensile) e il decennale USA sale al 4,863%. Il movimento è supportato dai dati sui prezzi alla produzione USA (PPI core salito dello 0,4% a novembre a fronte di un dato headline a -0,1%) e dall'indagine della Fed che segnala attese dei CFO per un'inflazione più elevata nel 2027, alimentando la prospettiva di tassi elevati più a lungo.
+* **Energia in rimbalzo tecnico giornaliero su debolezza mensile:** WTI (+2,46%) e Brent (+1,07%) recuperano terreno intraday dopo una correzione mensile superiore al 9%. Il Gas Naturale consolida il trend positivo (+2,39% giornaliero, +26,33% mensile).
+* **Metalli industriali sotto pressione ciclica:** Nonostante il modesto rimbalzo giornaliero del Rame (+0,92% a 5,292), il bilancio mensile segna una contrazione dell'11,77%, coerente con i dati macro negativi su scala globale: export del Giappone nettamente sotto le attese ed economia cinese che ha registrato un persistente rallentamento negli indicatori di novembre.
 
 ---
 
 ### 3. Lettura del ciclo
 
-Il quadro d'insieme riflette una dinamica di **rallentamento industriale con inflazione core persistente (rischio stagflattivo per i mercati sviluppati)**:
-1. **Domanda ciclica debole:** Il calo mensile sincronizzato di petrolio (~ -11%) e rame (~ -12%), congiuntamente alle battute d'arresto dell'export giapponese e dell'attività economica cinese, segnala un raffreddamento concreto del ciclo manifatturiero e commerciale globale.
-2. **Pressioni sui costi e politica monetaria restrittiva a lungo:** Nonostante il calo dei prezzi alla produzione complessivi (-0,1%), il rimbalzo del PPI core USA (+0,4%) e la persistenza dell'inflazione in India (6,17%) impediscono un allentamento delle condizioni finanziarie. La retorica della Fed orientata a ulteriori strette nel 2027 mantiene i tassi a lungo termine e il dollaro su livelli restrittivi.
-3. **Stress sui mercati e *risk-off*:** L'ascesa del VIX sopra quota 25 evidenzia un premio per il rischio in aumento, mentre le difficoltà segnalate per la "Main Street" americana confermano l'impatto cumulativo del costo del denaro su economia reale e immobiliare.
+Il quadro macroeconomico segnala una fase di **attrito da condizioni finanziarie restrittive con rischi di rallentamento della crescita (tardo ciclo/stagnazione)**:
+
+* **Stretta monetaria e costi di rifinanziamento:** Con il decennale USA vicino al 4,9% e il dollaro forte, il costo del capitale sta producendo effetti severi sull'economia reale statunitense. Lo confermano il crollo della fiducia dei costruttori edili ai minimi da 15 anni, il blocco dichiarato del mercato dei mutui (Mortgage Bankers Association) e l'accumulo di debito bancario nel settore agricolo.
+* **Divergenza inflattiva:** Sebbene i prezzi headline mostrino rallentamenti (PPI a -0,1%), le componenti core restano rigide (+0,4% mese su mese), supportando le aspettative delle imprese su pressioni inflazionistiche prolungate fino al 2027 e limitando i margini di allentamento delle banche centrali.
+* **Domanda globale fragile:** Il trend mensile marcatamente negativo delle materie prime industriali ed energetiche (Rame -11,77%, WTI e Brent a -9%) riflette il deterioramento dei motori manifatturieri ed esportatori asiatici (Cina e Giappone).
+* **Volatilità elevata:** Un VIX strutturalmente sopra quota 25 (e in rialzo di oltre il 10% su base mensile) indica che i mercati prezzano un rischio sistemico non trascurabile legato a recessione settoriale e tassi restrittivi.
 
 ---
 
 ### 4. Segnali da monitorare
 
-1. **Tenuta del supporto sui benchmark petroliferi:** Monitorare la tenuta di quota **75 $ per il WTI** e dell'area **80-82 $ per il Brent**; una violazione ribassista confermerebbe l'accelerazione del deterioramento della domanda globale.
-2. **Persistenza del VIX sopra soglia 25:** Il consolidamento al di sopra di questo livello indicherebbe il passaggio a un regime di volatilità strutturalmente più elevato, con rischio di vendite forzate su asset ciclici e azionari.
-3. **Resistenza del Treasury decennale USA attorno al 4,85% - 4,90%:** Livello chiave per valutare se le indicazioni della Fed su una stretta prolungata al 2027 continueranno a comprimere le valutazioni delle materie prime e a sostenere la forza del dollaro.
+1. **Soglia del 5,00% sul rendimento del Treasury decennale USA (`^TNX` a 4,863%):** Un avvicinamento o superamento di tale livello rischierebbe di aggravare ulteriormente la paralisi del mercato ipotecario e immobiliare emersa dai recenti dati.
+2. **Resistenza del Dollar Index (`DXY` a 106,57):** La continuazione del rally del biglietto verde potrebbe intensificare i deflussi dall'oro (dopo la rottura al ribasso verso i $3.630) e mantenere compresse le quotazioni del rame e del petrolio.
+3. **Indicatori di trasmissione del credito e consumi:** L'evoluzione dello stallo creditizio (mutui residenziali e debito agricolo) in correlazione alla diffusione della disinflazione core, come evidenziato dalle analisi della Federal Reserve.

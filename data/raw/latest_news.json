@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-16 01:54:40 UTC",
+  "timestamp_utc": "2026-12-16 16:41:47 UTC",
   "count": 18,
   "headlines": [
     {
@@ -34,33 +34,48 @@
     },
     {
       "source": "CNBC Commodities",
+      "title": "Homebuilder sentiment drops to 15-year low",
+      "published": "Wed, 16 Dec 2026 15:12:46 GMT"
+    },
+    {
+      "source": "CNBC Commodities",
+      "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "published": "Wed, 16 Dec 2026 15:27:07 GMT"
+    },
+    {
+      "source": "CNBC Commodities",
+      "title": "Property Play: Major technology partnership announced to make buildings healthier",
+      "published": "Wed, 16 Dec 2026 15:14:09 GMT"
+    },
+    {
+      "source": "CNBC Commodities",
+      "title": "Mortgage market is 'frozen': Mortgage Bankers Association",
+      "published": "Wed, 16 Dec 2026 12:20:13 GMT"
+    },
+    {
+      "source": "CNBC Commodities",
+      "title": "The mortgage market is 'frozen,' says MBA economist",
+      "published": "Wed, 16 Dec 2026 12:00:01 GMT"
+    },
+    {
+      "source": "CNBC Commodities",
       "title": "Thor Equities' Joseph Sitt breaks down his outlook on New York real estate, wealth tax plans",
       "published": "Tue, 15 Dec 2026 17:00:39 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-      "published": "Tue, 15 Dec 2026 16:17:11 GMT"
+      "source": "Google News Macro",
+      "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
+      "published": "Wed, 16 Dec 2026 15:12:52 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "Fed increasing interest rates was like throwing gasoline on housing market: Christie's Aaron Kirman",
-      "published": "Mon, 14 Dec 2026 19:02:11 GMT"
+      "source": "Google News Macro",
+      "title": "Farm Debt at Agricultural Banks Continues to Build - Kansas City Fed",
+      "published": "Wed, 16 Dec 2026 16:04:44 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-      "published": "Sun, 13 Dec 2026 13:30:56 GMT"
-    },
-    {
-      "source": "CNBC Commodities",
-      "title": "Real estate agent Peter Zaitzeff on if NYC taxes will spook luxury buyers",
-      "published": "Fri, 11 Dec 2026 22:58:57 GMT"
-    },
-    {
-      "source": "CNBC Commodities",
-      "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-      "published": "Fri, 11 Dec 2026 17:46:22 GMT"
+      "source": "Google News Macro",
+      "title": "Fed survey shows CFOs expect higher inflation in 2027 - Reuters",
+      "published": "Wed, 16 Dec 2026 13:15:53 GMT"
     },
     {
       "source": "Google News Macro",
@@ -69,28 +84,13 @@
     },
     {
       "source": "Google News Macro",
-      "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
-      "published": "Tue, 15 Dec 2026 21:02:00 GMT"
+      "title": "The Breadth of Core Inflation and the Pace of Disinflation - Atlanta Federal Reserve Bank",
+      "published": "Tue, 15 Dec 2026 20:03:46 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs - CNBC",
-      "published": "Tue, 15 Dec 2026 12:45:08 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves - WSJ",
-      "published": "Tue, 15 Dec 2026 07:01:00 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters",
-      "published": "Tue, 15 Dec 2026 21:02:08 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "RBA sells nearly half of its gold reserves, maintains 10% position - Kitco",
-      "published": "Tue, 15 Dec 2026 21:41:02 GMT"
+      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+      "published": "Wed, 16 Dec 2026 01:00:00 GMT"
     }
   ]
 }
