@@ -1,16 +1,23 @@
-# Comitato Macro Radar - 2026-12-16
+# Comitato Macro Radar - 2026-12-17
 
 ## Tesi Bull
-* **Forza del Gas Naturale:** Il comparto energetico trova un solido traino nel Gas Naturale (`NG=F`), salito a $3,944 (+2,39% giornaliero e +26,33% mensile).
-* **Rimbalzo tecnico su energia e metalli industriali:** Dopo le pesanti correzioni mensili, emergono acquisti intraday su WTI (+2,46% a $77,95), Brent (+1,07% a $84,06) e Rame (+0,92% a $5,292).
-* **Tassi e volatilità sotto i picchi mensili:** Nonostante il rialzo giornaliero, il rendimento del Treasury decennale USA registra un -5,04% su base mensile restando sotto la soglia del 5%, mentre il VIX arretra oggi (-0,51% a 25,27).
-* **Segnale di raffreddamento headline:** Il dato PPI headline negativo (-0,1%) indica una prima distensione sulle pressioni dei prezzi generali.
+
+* **Forte reazione intraday degli asset ciclici:** Il rame rimbalza del +4,57% e il petrolio WTI sale a 80,03 USD (+2,16%), sostenuti dalla distensione giornaliera del dollaro (`DXY` a 106,379).
+* **Calo della volatilità:** Il VIX flette nettamente del -7,28% a 22,04 (-13,43% mensile), indicando una riduzione della tensione di breve termine.
+* **Driver commerciali e monetari:** Gli accordi commerciali dell'India offrono supporto strutturale nel medio periodo, mentre la Bank of England ha sorpreso mantenendo i tassi fermi al 4%, aprendo a possibili pause monetarie.
+* **Resilienza energetica:** Il gas naturale mantiene un quadro mensile fortemente rialzista (+18,58%).
 
 ## Tesi Bear
-* **Stretta monetaria e inflazione core persistente:** Il PPI core (+0,4%) e le attese dei CFO per un'inflazione più elevata nel 2027 sostengono il decennale USA al 4,863% e il DXY a 106,573 (+2,92% mensile).
-* **Frattura nell'economia reale USA:** I costi di rifinanziamento causano il blocco del mercato dei mutui (MBA), la fiducia dei costruttori ai minimi da 15 anni e l'accumulo di debito agricolo.
-* **Contrazione ciclica globale:** I cali mensili di Rame (-11,77%), WTI (-9,06%) e Brent (-9,07%) rispecchiano il rallentamento cinese di novembre e l'export giapponese sotto le attese.
-* **Rischio sistemico e crollo dell'Oro:** Il VIX sopra 25 (+10,30% mensile) prezza tensioni elevate, mentre l'Oro scende a $3.636,80 (-2,71% die) tra dollaro forte e vendite australiane.
+
+* **Trend mensile compromesso:** Il rimbalzo odierno non cancella le pesanti perdite mensili delle materie prime industriali (rame -8,62%, WTI -6,95%, Brent -6,97%, oro -4,33%).
+* **Condizioni finanziarie rigide:** Il rendimento del Treasury 10Y sale al 4,895%, il dollaro resta forte su base mensile (+2,79%) e le banche centrali europee preparano rialzi di fine anno.
+* **Deterioramento macroeconomico reale:** L'export di Singapore è crollato, le esportazioni giapponesi deludono e l'immobiliare USA è "congelato" con la fiducia dei costruttori ai minimi da 15 anni.
+* **Fragilità generale:** Il credito agricolo è in aumento e il VIX, pur in calo, staziona ancora sopra la soglia critica di 20.
 
 ## Verdetto del Giudice
-1. **Sintesi del dibattito**: Nei numeri prevale nettamente la tesi Bear. I rimbalzi giornalieri su greggio e rame hanno natura tecnica a fronte di contrazioni mensili profonde (-9% circa sul petrolio, -11,77% sul rame), con il solo Gas Naturale (+26,33% mensile) in controtendenza. I dati macro confermano una fase di attrito da condizioni finanziarie restrittive (10Y al 4,863%, DXY a 106,573), volatilità strutturalmente alta (VIX a 25,27, +10,30% mensile) e stress reale su credito immobiliare, agricoltura e domanda asiatica, aggravati dalla rigidità dell'inflazione core (+0,4
+
+1. **Sintesi del dibattito**: La tesi Bear appare nettamente più solida nei dati fondamentali. I rialzi odierni di rame, WTI e oro rappresentano rimbalzi tecnici e ricoperture tattiche, insufficienti a ribaltare un quadro mensile negativo. Le condizioni finanziarie restano restrittive (tassi USA vicini al 4,90% e attese di rialzi in Europa) a fronte di segnali evidenti di frenata della domanda reale (crollo del commercio asiatico e blocco dell'immobiliare USA).
+2. **Bias prevalente**: Difensivo
+3. **Condizioni di invalidazione**:
+   * Discesa continuativa del VIX sotto quota 20 accompagnata da una rottura ribassista duratura del DXY sotto area 106.
+   * Capacità del WTI di consolidare stabilmente sopra 80,00 USD unitamente alla rinuncia ai rialzi dei tassi da parte delle banche centrali europee.

@@ -1,12 +1,12 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3480.57,
+  "cash": 5051.11,
   "positions": {
-    "Copper": 375.830676,
-    "WTI Crude Oil": 25.515022,
-    "Gold": 0.683601
+    "Copper": 92.494245,
+    "WTI Crude Oil": 6.311522,
+    "Gold": 1.093018
   },
-  "last_bias": "Neutrale",
+  "last_bias": "Difensivo",
   "history": [
     {
       "date": "2026-12-14",
@@ -20,6 +20,13 @@
       "total_value": 9944.48,
       "pnl_pct": -0.56,
       "bias": "Neutrale",
+      "rebalanced": true
+    },
+    {
+      "date": "2026-12-17",
+      "total_value": 10102.22,
+      "pnl_pct": 1.02,
+      "bias": "Difensivo",
       "rebalanced": true
     }
   ]

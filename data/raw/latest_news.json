@@ -1,7 +1,27 @@
 {
-  "timestamp_utc": "2026-12-16 16:41:47 UTC",
+  "timestamp_utc": "2026-12-17 12:22:48 UTC",
   "count": 18,
   "headlines": [
+    {
+      "source": "CNBC Economy",
+      "title": "Bank of England holds interest rates at 4%, against expectations",
+      "published": "Thu, 17 Dec 2026 12:09:59 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "published": "Thu, 17 Dec 2026 08:56:23 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "published": "Thu, 17 Dec 2026 03:52:12 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "published": "Thu, 17 Dec 2026 00:01:01 GMT"
+    },
     {
       "source": "CNBC Economy",
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -13,24 +33,14 @@
       "published": "Tue, 15 Dec 2026 17:00:32 GMT"
     },
     {
-      "source": "CNBC Economy",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "published": "Tue, 15 Dec 2026 15:45:12 GMT"
+      "source": "CNBC Commodities",
+      "title": "Zelman’s Ivy Zelman on homebuilder stocks under pressure, 2027 outlook",
+      "published": "Wed, 16 Dec 2026 19:37:17 GMT"
     },
     {
-      "source": "CNBC Economy",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "published": "Tue, 15 Dec 2026 03:30:00 GMT"
-    },
-    {
-      "source": "CNBC Economy",
-      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-      "published": "Mon, 14 Dec 2026 11:07:32 GMT"
-    },
-    {
-      "source": "CNBC Economy",
-      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-      "published": "Mon, 14 Dec 2026 14:21:00 GMT"
+      "source": "CNBC Commodities",
+      "title": "Why U.S. home sales could stay weak even if mortgage rates fall",
+      "published": "Wed, 16 Dec 2026 17:58:22 GMT"
     },
     {
       "source": "CNBC Commodities",
@@ -53,44 +63,34 @@
       "published": "Wed, 16 Dec 2026 12:20:13 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "The mortgage market is 'frozen,' says MBA economist",
-      "published": "Wed, 16 Dec 2026 12:00:01 GMT"
+      "source": "Google News Macro",
+      "title": "CRA evaluations show institutions are banking on Native communities - Federal Reserve Bank of Minneapolis",
+      "published": "Thu, 17 Dec 2026 08:25:38 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "Thor Equities' Joseph Sitt breaks down his outlook on New York real estate, wealth tax plans",
-      "published": "Tue, 15 Dec 2026 17:00:39 GMT"
+      "source": "Google News Macro",
+      "title": "Steady Growth in Farm Debt at Agricultural Banks - Kansas City Fed",
+      "published": "Wed, 16 Dec 2026 19:44:12 GMT"
+    },
+    {
+      "source": "Google News Macro",
+      "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - CNBC",
+      "published": "Thu, 17 Dec 2026 05:21:31 GMT"
+    },
+    {
+      "source": "Google News Macro",
+      "title": "Gold gains as dollar softens; Fed rate concerns linger - Reuters",
+      "published": "Thu, 17 Dec 2026 09:20:16 GMT"
     },
     {
       "source": "Google News Macro",
       "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
-      "published": "Wed, 16 Dec 2026 15:12:52 GMT"
+      "published": "Wed, 16 Dec 2026 15:57:01 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Farm Debt at Agricultural Banks Continues to Build - Kansas City Fed",
-      "published": "Wed, 16 Dec 2026 16:04:44 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "Fed survey shows CFOs expect higher inflation in 2027 - Reuters",
-      "published": "Wed, 16 Dec 2026 13:15:53 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
-      "published": "Tue, 15 Dec 2026 12:00:55 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "The Breadth of Core Inflation and the Pace of Disinflation - Atlanta Federal Reserve Bank",
-      "published": "Tue, 15 Dec 2026 20:03:46 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-      "published": "Wed, 16 Dec 2026 01:00:00 GMT"
+      "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq",
+      "published": "Thu, 17 Dec 2026 09:22:00 GMT"
     }
   ]
 }
