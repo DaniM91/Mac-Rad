@@ -1,39 +1,44 @@
-# Macro Radar Report - 2026-12-17
+# Macro Radar Report - 2026-12-18
+
+Ecco l'analisi sintetica del quadro macroeconomico e delle materie prime basata sui dati e sulle notizie rilevate al 18 dicembre 2026.
+
+---
 
 ### 1. Quadro attuale
-Dati di mercato rilevati il **17 dicembre 2026 alle 12:22:47 UTC**:
 
-| Asset / Indicatore | Simbolo | Prezzo / Livello | Var. Giornaliera (%) | Var. Mensile (%) |
-| :--- | :--- | :---: | :---: | :---: |
-| **WTI Crude Oil** | `CL=F` | 80,03 | +2,16% | -6,95% |
-| **Brent Crude Oil** | `BZ=F` | 86,65 | +0,55% | -6,97% |
-| **Natural Gas** | `NG=F` | 3,804 | -2,39% | +18,58% |
-| **Gold** | `GC=F` | 3.697,0 | +1,60% | -4,33% |
-| **Copper** | `HG=F` | 5,461 | +4,57% | -8,62% |
-| **US 10Y Treasury** | `^TNX` | 4,895 | +1,16% | -4,41% |
-| **US Dollar Index (DXY)** | `DX-Y.NYB` | 106,379 | -0,23% | +2,79% |
-| **VIX Volatility** | `^VIX` | 22,04 | -7,28% | -13,43% |
+| Asset / Indicatore | Simbolo | Ultimo Prezzo | Var. Giornaliera (%) | Var. Mensile (%) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Brent Crude Oil** | `BZ=F` | $87,17 | -2,78% | -5,20% |
+| **WTI Crude Oil** | `CL=F` | $80,18 | -1,63% | -3,70% |
+| **Gold** | `GC=F` | $3.666,00 | -1,84% | -2,03% |
+| **Natural Gas** | `NG=F` | $3,575 | -0,89% | +6,02% |
+| **Copper** | `HG=F` | $5,442 | +0,56% | -3,84% |
+| **US 10Y Treasury (Rendimento)** | `^TNX` | 4,971% | +1,55% | -2,59% |
+| **VIX Volatility** | `^VIX` | 20,84 | +2,26% | -15,15% |
+| **US Dollar Index (DXY)** | `DX-Y.NYB` | 106,083 | +0,03% | +2,14% |
 
 ---
 
 ### 2. Variazioni rilevanti e catalizzatori
-* **Rame (+4,57% oggi; -8,62% nel mese) e Petrolio WTI (+2,16% oggi; -6,95% nel mese):** Forte rimbalzo giornaliero dei principali asset ciclici dopo pesanti ribassi mensili. Il movimento odierno avviene in parallelo a una distensione del dollaro (-0,23%) e della volatilità, nonostante i segnali di rallentamento del commercio asiatico (crollo dell'export non petrolifero di Singapore a novembre e crescita delle esportazioni giapponesi nettamente sotto le attese). Sul fronte commerciale di medio periodo si registra però la notizia dei grandi accordi commerciali dell'India.
-* **Oro (+1,60% oggi; -4,33% nel mese):** Il metallo prezioso rimbalza dai minimi a due settimane sostenuto proprio dal lieve indebolimento del dollaro (`DXY`), mentre gli operatori ricalibrano le aspettative sui tassi della Federal Reserve dopo l'aggiornamento di dicembre sull'inflazione. Resta sullo sfondo la notizia della vendita di metà delle riserve auree da parte dell'Australia.
-* **US 10Y Treasury (+1,16% oggi a 4,895%) e Banche Centrali:** Il rendimento decennale USA torna a salire nella seduta odierna pur restando negativo su base mensile (-4,41%). Il movimento riflette un contesto monetario ancora teso: l'aggiornamento della Fed sull'inflazione di dicembre viene letto come un'arma a doppio taglio per l'azionario e le principali banche centrali europee sono indicate come pronte a seguire la Fed con rialzi dei tassi di fine anno, sebbene la Bank of England abbia sorpreso mantenendo i tassi invariati al 4%.
-* **Natural Gas (-2,39% oggi; +18,58% nel mese):** Flessione giornaliera interpretabile come presa di profitto rispetto a un bilancio mensile fortemente rialzista.
-* **VIX (-7,28% oggi a 22,04; -13,43% nel mese):** Netta riduzione della volatilità implicita giornaliera, che consolida il calo mensile pur rimanendo sopra la soglia di 20.
+
+* **Pressione ribassista su Petrolio e Metalli industriali nel mese:** Il Brent scende del -2,78% giornaliero (e -5,20% mensile a 87,17$), mentre il WTI si attesta a 80,18$ (-1,63%). A pesare sono i segnali di rallentamento della domanda e del commercio globale evidenziati dal crollo dell'export non petrolifero a Singapore e dal netto peggioramento delle esportazioni in Giappone. Il Rame tiene nel breve (+0,56%), ma sconta una flessione del -3,84% su base mensile.
+* **Oro sotto pressione per tassi e dollaro:** L'oro perde il -1,84% scivolando a 3.666$, avviandosi verso la seconda settimana consecutiva di ribassi. Il movimento è direttamente collegato ai segnali "falco" della Federal Reserve, al rafforzamento del dollaro (DXY sopra quota 106, +2,14% mensile) e all'aumento delle aspettative di ulteriori rialzi dei tassi.
+* **Rendimenti obbligazionari in decisa risalita:** Il decennale USA sale dell'1,55% portandosi al 4,971%. Il catalizzatore principale è l'azione coordinata e restrittiva delle banche centrali mondiali: la Bank of Japan ha alzato i tassi al massimo da 31 anni a causa dell'inflazione core ai massimi da un anno, mentre la BCE ha seguito la Fed con un ulteriore rialzo dei tassi.
+* **Aumento dell'avversione al rischio:** Il VIX sale a 20,84 (+2,26%), riflettendo l'incertezza generata dai dati immobiliari statunitensi (sentiment dei costruttori ai minimi da 15 anni e crollo dei nuovi cantieri a novembre) e dalle dichiarazioni dei CFO che prevedono ulteriori aumenti di prezzi (+4,4% nel 2027) a fronte di un'inflazione persistente.
 
 ---
 
 ### 3. Lettura del ciclo
-La combinazione dei dati e delle notizie descrive una fase di **tensione tra politiche monetarie restrittive e deterioramento dell'economia reale**:
-* **Inflazione e tassi:** Con il decennale USA vicino al 4,90%, un dollaro solido su base mensile (+2,79% a 106,379) e banche centrali europee orientate a nuovi rialzi (eccezion fatta per la pausa a sorpresa della BoE al 4%), le condizioni finanziarie restano rigide e l'attenzione sull'inflazione rimane elevata.
-* **Domanda ed economia reale:** Le notizie evidenziano criticità crescenti: il mercato immobiliare e ipotecario USA è definito "congelato" (fiducia dei costruttori ai minimi da 15 anni, timori di impatto sull'economia 2027), il credito agricolo è in aumento, la pressione su "Main Street" persiste e i dati sull'export di Giappone e Singapore segnalano debolezza della domanda globale. Questa fragilità trova riscontro nella performance mensile negativa di rame (-8,62%) e greggio (~ -7%).
-* **Propensione al rischio:** Il forte rimbalzo odierno di rame (+4,57%), WTI (+2,16%) e oro (+1,60%) accompagnato dal calo del VIX (-7,28%) indica una riduzione della tensione di breve periodo e possibili ricoperture tattiche, ma non smentisce ancora il quadro mensile di debolezza delle materie prime industriali ed energetiche (gas escluso).
+
+Il quadro macroeconomico segnala una fase avanzata di **inasprimento delle condizioni finanziarie con pressioni stagflazionistiche persistenti**:
+1. **Politica monetaria aggressiva e duratura:** L'inflazione non appare domata (segnalata dal record dell'inflazione giapponese e dalle aspettative aziendali per il 2027). La risposta delle banche centrali (Fed, BCE, BoJ) mantiene i rendimenti sovrani a ridosso del 5% e spinge il dollaro verso l'alto.
+2. **Impatto sull'economia reale:** I settori maggiormente sensibili ai tassi mostrano un marcato deterioramento. Il comparto residenziale USA mostra segnali di congelamento operativo con potenziale impatto economico fino al 2027, mentre il commercio estero in Asia mostra contrazioni visibili.
+3. **Reazione dei mercati reali:** L'energia e i metalli industriali prezzano un indebolimento del ciclo economico globale, mentre l'oro non riesce a fungere da rifugio nell'immediato a causa dell'elevato costo opportunità imposto dai tassi nominali elevati e dalla solidità del biglietto verde.
 
 ---
 
 ### 4. Segnali da monitorare
-1. **Soglie tecniche chiave su energia, tassi e dollaro:** Verificare la capacità del WTI di mantenersi sopra **80,00 USD** (attualmente 80,03), l'eventuale avvicinamento del rendimento US 10Y alla soglia psicologica del **5,00%** (ora al 4,895%) e la tenuta di area **106** sul `DXY` (106,379), determinanti per capire se il rimbalzo odierno di oro e rame sia sostenibile.
-2. **Decisioni delle altre banche centrali europee:** Dopo la sorpresa della Bank of England ferma al 4%, monitorare se le principali banche centrali europee procederanno effettivamente con i rialzi di fine anno annunciati, confermando o attenuando la pressione sui rendimenti globali.
-3. **Tenuta del VIX e nuovi riscontri su immobiliare e commercio:** Osservare se il `VIX` (ora a 22,04) proseguirà la discesa verso quota **20** o se i timori sul settore immobiliare USA e sulla contrazione dell'export asiatico torneranno ad alimentare avversione al rischio.
+
+1. **Rendimento del Treasury decennale al test del 5,00%:** Con l'attuale 4,971%, la rottura al rialzo della soglia psicologica del 5% rischierebbe di accentuare le vendite sia sull'azionario che sui metalli preziosi.
+2. **Tenuta della soglia psicologica di 80$ sul WTI:** Il greggio quota a 80,18$; una rottura decisa sotto gli 80$ confermerebbe l'accelerazione del rallentamento della domanda manifatturiera e commerciale globale.
+3. **Indice DXY e supporto dell'Oro a 3.650$:** Monitorare se il Dollar Index consoliderà sopra 106,00, determinando un'ulteriore estensione della correzione dell'oro verso i minimi del mese.

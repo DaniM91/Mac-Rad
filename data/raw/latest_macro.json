@@ -1,53 +1,53 @@
 {
-  "timestamp_utc": "2026-12-17 12:22:47 UTC",
+  "timestamp_utc": "2026-12-18 11:58:48 UTC",
   "assets": {
     "WTI Crude Oil": {
       "symbol": "CL=F",
-      "price": 80.03,
-      "daily_change_pct": 2.16,
-      "monthly_change_pct": -6.95
+      "price": 80.18,
+      "daily_change_pct": -1.63,
+      "monthly_change_pct": -3.7
     },
     "Natural Gas": {
       "symbol": "NG=F",
-      "price": 3.804,
-      "daily_change_pct": -2.39,
-      "monthly_change_pct": 18.58
+      "price": 3.575,
+      "daily_change_pct": -0.89,
+      "monthly_change_pct": 6.02
     },
     "Gold": {
       "symbol": "GC=F",
-      "price": 3697.0,
-      "daily_change_pct": 1.6,
-      "monthly_change_pct": -4.33
+      "price": 3666.0,
+      "daily_change_pct": -1.84,
+      "monthly_change_pct": -2.03
     },
     "US 10Y Treasury": {
       "symbol": "^TNX",
-      "price": 4.895,
-      "daily_change_pct": 1.16,
-      "monthly_change_pct": -4.41
+      "price": 4.971,
+      "daily_change_pct": 1.55,
+      "monthly_change_pct": -2.59
     },
     "Brent Crude Oil": {
       "symbol": "BZ=F",
-      "price": 86.65,
-      "daily_change_pct": 0.55,
-      "monthly_change_pct": -6.97
+      "price": 87.17,
+      "daily_change_pct": -2.78,
+      "monthly_change_pct": -5.2
     },
     "Copper": {
       "symbol": "HG=F",
-      "price": 5.461,
-      "daily_change_pct": 4.57,
-      "monthly_change_pct": -8.62
+      "price": 5.442,
+      "daily_change_pct": 0.56,
+      "monthly_change_pct": -3.84
     },
     "US Dollar Index (DXY)": {
       "symbol": "DX-Y.NYB",
-      "price": 106.379,
-      "daily_change_pct": -0.23,
-      "monthly_change_pct": 2.79
+      "price": 106.083,
+      "daily_change_pct": 0.03,
+      "monthly_change_pct": 2.14
     },
     "VIX Volatility": {
       "symbol": "^VIX",
-      "price": 22.04,
-      "daily_change_pct": -7.28,
-      "monthly_change_pct": -13.43
+      "price": 20.84,
+      "daily_change_pct": 2.26,
+      "monthly_change_pct": -15.15
     }
   }
 }

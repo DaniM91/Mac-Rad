@@ -1,11 +1,16 @@
 {
-  "timestamp_utc": "2026-12-17 12:22:48 UTC",
+  "timestamp_utc": "2026-12-18 11:58:49 UTC",
   "count": 18,
   "headlines": [
     {
       "source": "CNBC Economy",
-      "title": "Bank of England holds interest rates at 4%, against expectations",
-      "published": "Thu, 17 Dec 2026 12:09:59 GMT"
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "published": "Fri, 18 Dec 2026 03:58:03 GMT"
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "published": "Thu, 17 Dec 2026 15:09:51 GMT"
     },
     {
       "source": "CNBC Economy",
@@ -28,9 +33,14 @@
       "published": "Wed, 16 Dec 2026 01:30:39 GMT"
     },
     {
-      "source": "CNBC Economy",
-      "title": "The economy isn't doing Main Street many favors",
-      "published": "Tue, 15 Dec 2026 17:00:32 GMT"
+      "source": "CNBC Commodities",
+      "title": "November housing starts sink: What you need to know",
+      "published": "Thu, 17 Dec 2026 19:34:15 GMT"
+    },
+    {
+      "source": "CNBC Commodities",
+      "title": "Proptech funding falls in 2026, but construction is a clear winner",
+      "published": "Thu, 17 Dec 2026 14:04:29 GMT"
     },
     {
       "source": "CNBC Commodities",
@@ -53,44 +63,34 @@
       "published": "Wed, 16 Dec 2026 15:27:07 GMT"
     },
     {
-      "source": "CNBC Commodities",
-      "title": "Property Play: Major technology partnership announced to make buildings healthier",
-      "published": "Wed, 16 Dec 2026 15:14:09 GMT"
-    },
-    {
-      "source": "CNBC Commodities",
-      "title": "Mortgage market is 'frozen': Mortgage Bankers Association",
-      "published": "Wed, 16 Dec 2026 12:20:13 GMT"
+      "source": "Google News Macro",
+      "title": "The Fed’s Dot Plot Muddles the Message on Inflation - Bloomberg",
+      "published": "Fri, 18 Dec 2026 11:00:12 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "CRA evaluations show institutions are banking on Native communities - Federal Reserve Bank of Minneapolis",
-      "published": "Thu, 17 Dec 2026 08:25:38 GMT"
+      "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength - Reuters",
+      "published": "Fri, 18 Dec 2026 11:20:58 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Steady Growth in Farm Debt at Agricultural Banks - Kansas City Fed",
-      "published": "Wed, 16 Dec 2026 19:44:12 GMT"
+      "title": "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks - WSJ",
+      "published": "Fri, 18 Dec 2026 11:01:54 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - CNBC",
-      "published": "Thu, 17 Dec 2026 05:21:31 GMT"
+      "title": "The Money Supply and Its Evolving Role in Viewing Inflation - Federal Reserve Bank of Atlanta",
+      "published": "Thu, 17 Dec 2026 17:10:05 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Gold gains as dollar softens; Fed rate concerns linger - Reuters",
-      "published": "Thu, 17 Dec 2026 09:20:16 GMT"
+      "title": "An Independent Federal Reserve Still Needs Accountability - National Review",
+      "published": "Fri, 18 Dec 2026 11:00:00 GMT"
     },
     {
       "source": "Google News Macro",
-      "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
-      "published": "Wed, 16 Dec 2026 15:57:01 GMT"
-    },
-    {
-      "source": "Google News Macro",
-      "title": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - Nasdaq",
-      "published": "Thu, 17 Dec 2026 09:22:00 GMT"
+      "title": "Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen - Yahoo Finance",
+      "published": "Fri, 18 Dec 2026 10:03:10 GMT"
     }
   ]
 }
