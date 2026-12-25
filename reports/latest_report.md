@@ -1,43 +1,45 @@
-# Macro Radar Report - 2026-12-22
+# Macro Radar Report - 2026-12-25
 
-Di seguito l'analisi macroeconomica e sulle materie prime basata sui dati raccolti il **22 dicembre 2026 alle 13:29:17 UTC**.
-
-## 1. Quadro attuale
-
-| Asset / Indicatore | Simbolo | Prezzo / Livello | Variazione Giornaliera | Variazione Mensile |
-| :--- | :--- | :---: | :---: | :---: |
-| **WTI Crude Oil** | `CL=F` | 84,30 | +2,88% | +5,15% |
-| **Brent Crude Oil** | `BZ=F` | 91,31 | +0,77% | +2,17% |
-| **Natural Gas** | `NG=F` | 3,586 | +2,49% | +12,63% |
-| **Gold** | `GC=F` | 3.594,0 | -1,15% | -1,57% |
-| **Copper** | `HG=F` | 5,425 | +0,18% | -3,58% |
-| **US 10Y Treasury** | `^TNX` | 5,01 | +0,62% | +1,87% |
-| **US Dollar Index (DXY)** | `DX-Y.NYB` | 106,129 | -0,03% | +1,73% |
-| **VIX Volatility** | `^VIX` | 18,11 | +6,53% | -31,97% |
+Di seguito l'analisi dei dati di mercato raccolti al **25 dicembre 2026 (13:03:16 UTC)** e dei principali catalizzatori macroeconomici emersi nelle ultime ore.
 
 ---
 
-## 2. Variazioni rilevanti e catalizzatori
+### 1. Quadro attuale
 
-* **Rally dell'energia e pressione sull'Oro:** Il movimento giornaliero più netto tra le materie prime riguarda il **WTI (+2,88%)** e il **Gas Naturale (+2,49%, +12,63% sul mese)**, accompagnati dal **Brent (+0,77%)**. Come riportato da *Bloomberg*, il rialzo del greggio sta riaccendendo i rischi inflazionistici, spingendo l'**Oro in calo (-1,15% giornaliero, -1,57% mensile)**.
-* **Tassi reali/nominali in ascesa e forza del Dollaro:** Il rendimento del **Treasury USA a 10 anni ha raggiunto quota 5,01% (+0,62% oggi, +1,87% nel mese)** e il **DXY consolida sopra 106 (+1,73% mensile)**. Questo scenario riflette un ciclo globale nuovamente restrittivo: la *CNBC* segnala che la BCE ha seguito la Fed con un rialzo dei tassi (mentre il Regno Unito ha mantenuto i tassi fermi) e il Giappone ha alzato i tassi ai massimi da 31 anni a fronte di un'inflazione core ai massimi da un anno. Sul fronte USA pesa inoltre la fermezza di Kevin Warsh nel mantenere il target di inflazione della Fed al 2% (*Fortune*) in vista del rapporto sull'inflazione di questa settimana (*Marketplace.org*).
-* **Debolezza mensile del Rame (-3,58%):** Nonostante una seduta sostanzialmente piatta (+0,18%), il metallo rosso sconta i segnali di raffreddamento della domanda globale e delle costruzioni: in Cina i rendimenti obbligazionari ai minimi storici alimentano timori di stagnazione in stile giapponese, le esportazioni non petrolifere di Singapore a novembre sono crollate ben sotto le attese, mentre negli Stati Uniti i nuovi cantieri edili (*housing starts*) di novembre hanno registrato una forte contrazione e i titoli dei costruttori restano sotto pressione.
-* **Rimbalzo della volatilità (+6,53% sul VIX):** Pur restando in calo del 31,97% su base mensile, l'indice VIX risale oggi a 18,11, segnalando un ritorno della cautela sui mercati tra i rinnovati timori inflazionistici legati all'energia e le incognite delle banche centrali per il 2027 (inflazione, AI e debito, secondo *Reuters*).
-
----
-
-## 3. Lettura del ciclo
-
-Il quadro attuale evidenzia una **tensione tra spinte inflazionistiche da offerta/energia e segnali di rallentamento nell'economia reale**, con una politica monetaria che rimane aggressiva:
-
-1. **Divergenza Energia vs Metalli Industriali:** La forza sincronizzata di greggio e gas naturale mantiene viva la pressione sui prezzi proprio mentre il rame riflette la fragilità ciclica di Cina (rischio stagnazione) e immobiliare USA (calo dei cantieri e debolezza delle vendite residenziali anche a fronte di eventuali cali dei tassi ipotecari).
-2. **Regime "Higher-for-Longer" globale:** Con Fed, BCE e Bank of Japan tutte orientate al rialzo dei tassi, il decennale USA sopra la soglia del 5% e un dollaro oltre 106 esercitano un drenaggio sulle attività prive di rendimento come l'oro, penalizzato oggi dal doppio effetto di rendimenti in salita e rischi di inflazione che riducono i margini per allentamenti monetari nel 2027.
-3. **Rischio di mercato in risalita tattica:** La compressione mensile del VIX (-31,97%) lascia spazio a strappi giornalieri (+6,53%) ogni volta che i catalizzatori energetici mettono in discussione la traiettoria di rientro dell'inflazione verso il 2%.
+| Categoria | Asset / Indicatore | Simbolo | Prezzo / Livello | Var. Giornaliera (%) | Var. Mensile (%) |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **Energia** | WTI Crude Oil | `CL=F` | 80,93 | -0,44% | -3,29% |
+| **Energia** | Brent Crude Oil | `BZ=F` | 90,80 | +0,17% | -4,03% |
+| **Energia** | Natural Gas | `NG=F` | 3,444 | -2,79% | +5,35% |
+| **Metalli** | Gold | `GC=F` | 3.646,70 | +0,78% | +3,14% |
+| **Metalli** | Copper | `HG=F` | 5,455 | +0,81% | +2,30% |
+| **Tassi** | US 10Y Treasury | `^TNX` | 5,028 | 0,00% | +2,53% |
+| **Valute** | US Dollar Index (DXY) | `DX-Y.NYB` | 106,06 | -0,29% | +2,31% |
+| **Volatilità** | VIX Volatility | `^VIX` | 14,82 | -5,48% | -47,61% |
 
 ---
 
-## 4. Segnali da monitorare
+### 2. Variazioni rilevanti e catalizzatori
 
-1. **Report sull'inflazione USA di questa settimana:** Evento chiave per verificare se il rialzo recente dei prezzi energetici (WTI a 84,30$ e Gas Naturale +12,63% nel mese) si stia trasferendo sulle aspettative di prezzo e per valutare la tenuta del target Fed del 2% sostenuto da Warsh.
-2. **Tenuta della soglia del 5,00% sul Treasury USA 10Y (attualmente 5,01%) e di area 106 sul DXY:** Un consolidamento stabile sopra questi livelli potrebbe estendere le prese di profitto sull'Oro (area 3.594$) e aggravare la pressione sul comparto immobiliare e sui costruttori USA.
-3. **Forbice WTI/Brent vs Rame e rendimenti cinesi:** Monitorare se l'allungo del greggio (WTI verso 85$, Brent oltre 91$) proseguirà in presenza di rendimenti obbligazionari cinesi ai minimi storici e Rame debole (5,425$), configurando uno scenario complesso per le banche centrali all'ingresso nel 2027.
+* **Crollo mensile della volatilità (VIX -47,61% a 14,82; -5,48% giornaliero):** Nonostante un dicembre segnato da forte attività delle banche centrali — con i rialzi dei tassi da parte di Fed, BCE (17 dicembre) e Banca del Giappone (ai massimi da 31 anni, 18 dicembre) — la volatilità implicita si è quasi dimezzata nell'ultimo mese, attestandosi su livelli contenuti nella giornata del 25 dicembre. A calmierare le tensioni contribuisce anche il dibattito su un possibile picco dell'inflazione sollevato da PIMCO.
+* **Tassi US 10Y oltre il 5% (5,028%, +2,53% mensile) e Dollaro forte (106,06, +2,31% mensile):** Il rialzo mensile dei rendimenti decennali e del biglietto verde riflette direttamente i dati sull'inflazione core statunitense (la misura preferita dalla Fed), accelerata al 3,8% il mese scorso toccando i massimi da tre anni, e la conseguente postura restrittiva della Fed. Il lieve ritracciamento odierno del DXY (-0,29%) si inserisce in un contesto di tensioni politiche legate alle dichiarazioni di Trump, che ha definito la Fed il "principale problema".
+* **Tenuta di Oro ($3.646,70, +0,78% g / +3,14% m) e Rame ($5,455, +0,81% g / +2,30% m):** Entrambi i metalli mostrano forza sia su base giornaliera che mensile, nonostante l'apprezzamento del dollaro e tassi sopra il 5%. L'oro beneficia della persistenza inflazionistica (3,8%) e delle frizioni attorno alla politica monetaria; il rame avanza nonostante il crollo delle vendite di nuove case USA ai minimi da oltre quattro anni e i timori di stagnazione in Cina, trovando verosimilmente supporto nella tenuta di altre economie asiatiche (espansione del credito in India e boom tecnologico/AI in Corea del Sud).
+* **Debolezza mensile del greggio (WTI -3,29% a $80,93; Brent -4,03% a $90,80) e storno odierno del Gas Naturale (-2,79% g / +5,35% m):** Il petrolio sconta le preoccupazioni sulla domanda globale legate ai rendimenti obbligazionari ai minimi storici in Cina (che alimentano timori di una stagnazione stile Giappone) e al raffreddamento del mercato immobiliare USA. Il gas naturale corregge oggi quasi tre punti percentuali dopo aver accumulato un solido progresso mensile.
+
+---
+
+### 3. Lettura del ciclo
+
+I dati delineano una **fase di attrito tra inflazione persistente e rallentamento dei settori sensibili al credito**, con segnali contrastanti tra mercati finanziari e materie prime:
+
+1. **Pressione monetaria globale:** Il ritorno dell'inflazione core USA al 3,8% e il balzo dell'inflazione giapponese hanno spinto Fed, BCE e BoJ verso ulteriori strette monetarie (con la sola eccezione della sorpresa di pausa nel Regno Unito). I rendimenti USA sopra il 5% e il DXY sopra 106 confermano condizioni finanziarie rigide.
+2. **Segnali di frattura nell'economia reale:** L'impatto dei tassi elevati è visibile nel settore immobiliare statunitense — con le vendite di nuove case ai minimi da oltre quattro anni, difficoltà previste fino al 2027 e titoli dei costruttori ancora in cerca di un minimo ciclico — e in una crescente polarizzazione (fascia alta di New York in espansione, fasce medie e basse in sofferenza). A ciò si aggiunge il rischio stagnazione in Cina evidenziato dai rendimenti ai minimi record.
+3. **Divergenza nei prezzi degli asset:** Mentre il petrolio (-3,3%/-4,0% nel mese) riflette i rischi sulla crescita globale e il VIX a 14,82 segnala un posizionamento disteso sul rischio di breve periodo, la forza simultanea di oro e rame suggerisce che il mercato sta coprendo il rischio inflazionistico senza però prezzare una recessione globale generalizzata. Resta aperta la questione sollevata da PIMCO sull'eventualità che la Fed stia mantenendo una linea eccessivamente restrittiva a ridosso di un possibile picco dell'inflazione.
+
+---
+
+### 4. Segnali da monitorare
+
+1. **Tenuta della soglia del 5,00% sull'US 10Y Treasury (5,028%) e area 106 sul DXY:** Verificare nei prossimi giorni se i rendimenti si consolidano sopra il 5% sulla scia del dato d'inflazione al 3,8%, aggravando la pressione sul comparto immobiliare USA, oppure se l'ipotesi di picco inflazionistico favorirà un rientro sotto tale livello.
+2. **Area $80 sul WTI ($80,93) e $90 sul Brent ($90,80):** Monitorare la tenuta di questi supporti psicologici dopo le perdite mensili, per valutare se i timori di stagnazione cinese prevarranno sulla resilienza mostrata dal rame.
+3. **Reazione del VIX (14,82) alla riapertura post-festiva:** Dopo il crollo del 47,61% nell'ultimo mese, osservare un eventuale riallineamento della volatilità con il ritorno dei volumi standard di mercato e alla luce delle tensioni politiche tra la Casa Bianca e la Federal Reserve.
